@@ -1,0 +1,19 @@
+{
+  "iri": "f2cd78c6-bbb0-4ffa-8cd8-e54eff2162c0",
+  "projectIri": "f2cd78c6-bbb0-4ffa-8cd8-e54eff2162c0",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {},
+    "description": {}
+  },
+  "metadata": {
+    "creationDate": "2026-04-03T13:19:52.525Z",
+    "modificationDate": "2026-04-03T14:13:18.936Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-03T14:13:21.899Z",
+  "_exportedBy": "http://localhost:3100"
+}
